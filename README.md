@@ -45,13 +45,16 @@ F(s) = \Theta(s) = \frac{K_{\text{DC}} V_0}{s^2(\tau s + 1)}
 Applying the Cauchy Residue Theorem at $`s = 0`$ (multiplicity 2) and $`s = -1/\tau`$ (simple pole):
 
 1. **Residue at $`s = 0`$:**
-   ```math
-   \text{Res}[F(s)e^{st}, s=0] = \lim_{s\to 0}\frac{d}{ds}\left[\frac{K_{\text{DC}}V_0 e^{st}}{\tau s + 1}\right] = K_{\text{DC}}V_0(t - \tau)
-   ```
+
+```math
+\text{Res}[F(s)e^{st}, s=0] = \lim_{s\to 0}\frac{d}{ds}\left[\frac{K_{\text{DC}}V_0 e^{st}}{\tau s + 1}\right] = K_{\text{DC}}V_0(t - \tau)
+```
+
 2. **Residue at $`s = -1/\tau`$:**
-   ```math
-   \text{Res}\left[F(s)e^{st}, s=-\frac{1}{\tau}\right] = \lim_{s\to -1/\tau}\frac{K_{\text{DC}}V_0 e^{st}}{\tau s^2} = K_{\text{DC}}V_0\tau e^{-t/\tau}
-   ```
+
+```math
+\text{Res}\left[F(s)e^{st}, s=-\frac{1}{\tau}\right] = \lim_{s\to -1/\tau}\frac{K_{\text{DC}}V_0 e^{st}}{\tau s^2} = K_{\text{DC}}V_0\tau e^{-t/\tau}
+```
 
 Summing the residues gives the ideal position response:
 
